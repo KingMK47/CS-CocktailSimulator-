@@ -1,0 +1,15 @@
+{
+  "WorkspaceID": "dv.ws.57933096-57a9-4850-b02c-bee81496e6d5",
+  "RepoID": "dv.repo.760f94dd-c362-4dd0-ac5f-b34f461d1cf3",
+  "Path": "C:\\Users\\mk47k\\CS(Cocktail Simulator)",
+  "AccountID": "Google_115094579076748332917",
+  "BranchID": "dv.branch.1",
+  "BranchName": "main",
+  "CommitID": "dv.commit.1",
+  "Paused": false,
+  "ShouldDownload": false,
+  "RepoName": "Pour Decisions",
+  "ReadOnly": false,
+  "DigestMethod": "sha1",
+  "OrganizationTier": "EDUCATION"
+}

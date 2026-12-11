@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 20d6efe9a33b54842ac457aae25f2650
+  - enabled: 1
+    path: Assets/Scenes/Demo_VerticalSlice.unity
+    guid: cb8fdb8f2e8be7f40aa4dfcd5bfee0c3
+  - enabled: 1
+    path: Assets/Scenes/Controls.unity
+    guid: 2745d75734c061e40925a308d5922590
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0
